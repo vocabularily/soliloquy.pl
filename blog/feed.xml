@@ -5,8 +5,17 @@
   <link href="https://soliloquy.pl/blog/feed.xml" rel="self"/>
   <link href="https://soliloquy.pl/blog/" rel="alternate"/>
   <id>https://soliloquy.pl/blog/</id>
-  <updated>2026-11-17T00:00:00Z</updated>
+  <updated>2026-11-24T00:00:00Z</updated>
   <author><name>Soliloquy</name></author>
+  <entry>
+    <title>1500 dni z rzędu, a nadal cisza. Co naprawdę mierzą aplikacje</title>
+    <link href="https://soliloquy.pl/blog/streak-1500-dni-nadal-cisza/"/>
+    <id>https://soliloquy.pl/blog/streak-1500-dni-nadal-cisza/</id>
+    <published>2026-11-24T00:00:00Z</published>
+    <updated>2026-11-24T00:00:00Z</updated>
+    <summary type="text">1500 dni z rzędu w aplikacji, a w rozmowie cisza. Seria dni liczy kliknięcia, nie mówienie. Zobacz, co naprawdę powinieneś mierzyć.</summary>
+    <author><name>Sławomir Onyszko</name></author>
+  </entry>
   <entry>
     <title>Rozumiem, ale nie mówię. To nie wina twojego talentu</title>
     <link href="https://soliloquy.pl/blog/rozumiem-ale-nie-mowie/"/>
