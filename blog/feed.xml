@@ -5,8 +5,17 @@
   <link href="https://soliloquy.pl/blog/feed.xml" rel="self"/>
   <link href="https://soliloquy.pl/blog/" rel="alternate"/>
   <id>https://soliloquy.pl/blog/</id>
-  <updated>2026-12-08T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
   <author><name>Soliloquy</name></author>
+  <entry>
+    <title>Aplikacja z ćwiczeniami, nauczyciel, podcasty, AI. Uczciwe porównanie sposobów na mówienie</title>
+    <link href="https://soliloquy.pl/blog/drill-app-lektor-samodzielna-nauka/"/>
+    <id>https://soliloquy.pl/blog/drill-app-lektor-samodzielna-nauka/</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary type="text">Do mówienia po angielsku prowadzi pięć zwyczajnych dróg. Na każdej z nich ktoś obiecuje ci ten sam cel. Nie będę ci obiecywał. Pokażę, co każda daje.</summary>
+    <author><name>Sławomir Onyszko</name></author>
+  </entry>
   <entry>
     <title>Jak naprawdę buduje się mówienie. Trzy rzeczy, których nie da się pominąć</title>
     <link href="https://soliloquy.pl/blog/jak-naprawde-buduje-sie-mowienie/"/>
