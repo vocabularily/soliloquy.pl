@@ -5,8 +5,17 @@
   <link href="https://soliloquy.pl/blog/feed.xml" rel="self"/>
   <link href="https://soliloquy.pl/blog/" rel="alternate"/>
   <id>https://soliloquy.pl/blog/</id>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>Soliloquy</name></author>
+  <entry>
+    <title>Trudne pytania o naukę z AI. Szczere odpowiedzi bez obietnic</title>
+    <link href="https://soliloquy.pl/blog/trudne-pytania-o-nauke-z-ai/"/>
+    <id>https://soliloquy.pl/blog/trudne-pytania-o-nauke-z-ai/</id>
+    <published>2026-12-29T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary type="text">Jeśli aplikacje językowe już cię zawiodły, pewnie masz te same wątpliwości. Zaufanie przychodzi powoli. Tu znajdziesz konkretne odpowiedzi.</summary>
+    <author><name>Sławomir Onyszko</name></author>
+  </entry>
   <entry>
     <title>Plan na 10 dni próby: jak sprawdzić trzy mechanizmy, nie wierząc nikomu na słowo</title>
     <link href="https://soliloquy.pl/blog/plan-na-trial/"/>
